@@ -1,4 +1,7 @@
-`{
+Example Person Record:
+
+```json
+{
         "name": "Paul the Extrovert",
         "interests": [
             "hiking",
@@ -14,4 +17,5 @@
             "lat": 47.599088077746394,
             "long": -122.3339125374332
         }
-    },`
+    },
+```
