@@ -8,24 +8,6 @@
     },
     "group1": [
     {
-        "name": "Mike the Gamer",
-        "interests": [
-            "xbox",
-            "gaming",
-            "beer",
-            "cs:go",
-            "playstation"
-        ],
-        "values": [
-            "lag kills"
-        ],
-        "age": "17",
-        "coordinates": {
-            "lat": 47.599088077746394,
-            "long": -122.3339125374332
-        }
-    },
-    {
         "name": "Bob the Average Guy",
         "interests": [
             "reading",
@@ -172,26 +154,6 @@
             "love"
         ],
         "age": "26",
-        "coordinates": {
-            "lat": 47.62446091996251,
-            "long": -122.32016064226627
-    }
-    },
-    {
-        "name": "Ana the Artist",
-        "interests": [
-            "drawing",
-            "art",
-            "music",
-            "classical music",
-            "tea",
-            "running"
-        ],
-        "values": [
-            "post-modernism",
-            "beauty"
-        ],
-        "age": "32",
         "coordinates": {
             "lat": 47.62446091996251,
             "long": -122.32016064226627
