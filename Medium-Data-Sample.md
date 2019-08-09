@@ -34,193 +34,99 @@
         }
     },
     {
-        "name": "James the Sports Guy",
+        "name": "Paul the Extrovert",
         "interests": [
-            "cycling",
-            "running",
-            "walking",
-            "basketball",
+            "hiking",
+            "skiing",
+            "coffee",
             "traveling"
         ],
         "values": [
-            "individuality"
+            "adventure"
         ],
-        "age": "29",
+        "age": "26",
         "coordinates": {
             "lat": 47.599088077746394,
             "long": -122.3339125374332
         }
     },
     {
-        "name": "Alan the Writer",
+        "name": "Tom the Family Guy",
         "interests": [
-            "books",
             "reading",
             "writing",
             "coffee",
-            "sleeping",
-            "Running"
-        ],
-        "values": [
-            "spirituality"
-        ],
-        "age": "32",
-        "coordinates": {
-            "lat": 47.599088077746394,
-            "long": -122.3339125374332
-        }
-    }
-    ,{
-        "name": "Steve the Programmer",
-        "interests": [
-            "programming",
-            "artificial intelligence",
-            "computers",
-            "coffee",
-            "cycling",
-            "poetry"
-        ],
-        "values": [
-            "individuality",
-            "freedom of speech"
-        ],
-        "age": "25",
-        "coordinates": {
-            "lat": 47.599088077746394,
-            "long": -122.3339125374332
-        }
-    },
-    {
-        "name": "Laea the Space Pirate",
-        "interests": [
-            "coffee",
-            "pirating",
-            "traveling",
+            "binge watching",
             "netflix"
         ],
         "values": [
-            "vegetarianism",
-            "individuality"
-        ],
-        "age": "39",
-        "coordinates": {
-            "lat": 47.62446091996251,
-            "long": -122.32016064226627
-    }
-    },
-    {
-        "name": "Jules the Hipster",
-        "interests": [
-            "Scruffy Beards",
-            "coffee",
-            "tumblr",
-            "postmodern art"
-        ],
-        "values": [
-            "individuality",
-            "relationships"
-        ],
-        "age": "21",
-        "coordinates": {
-            "lat": 47.62446091996251,
-            "long": -122.32016064226627
-    }
-    },
-    {
-        "name": "Hale the Chef",
-        "interests": [
-            "food",
-            "cooking",
-            "tea",
-            "microbrewery",
-            "turkish cuisine"
-        ],
-        "values": [
-            "family",
-            "love"
-        ],
-        "age": "29",
-        "coordinates": {
-            "lat": 47.62446091996251,
-            "long": -122.32016064226627
-    }
-    },
-    {
-        "name": "Natalie the Lawyer",
-        "interests": [
-            "law",
-            "bird law",
-            "coffee",
-            "running"
-        ],
-        "values": [
-            "love",
-            "individuality"
-        ],
-        "age": "33",
-        "coordinates": {
-            "lat": 47.62446091996251,
-            "long": -122.32016064226627
-    }
-    },
-    {
-        "name": "Kate the Teacher",
-        "interests": [
-            "education",
-            "kids",
-            "iced tea",
-            "apple pie",
-            "science"
-        ],
-        "values": [
-            "individuality",
-            "scepticism"
+            "family"
         ],
         "age": "32",
         "coordinates": {
-            "lat": 47.62446091996251,
-            "long": -122.32016064226627
-    }
+            "lat": 47.599088077746394,
+            "long": -122.3339125374332
+        }
     },
+    }
+],
+    "group2": [
     {
-        "name": "Maria the Engineer",
+        "name": "Julia the Jukebox",
         "interests": [
-            "science",
-            "tech",
-            "engineering",
-            "hackathons",
+            "music",
+            "rock",
             "coffee",
-            "running"
+            "guitar hero"
         ],
         "values": [
-            "individuality",
-            "free speech",
-            "activism"
+            "individuality"
         ],
         "age": "22",
         "coordinates": {
             "lat": 47.62446091996251,
             "long": -122.32016064226627
-    }
+        }
     },
     {
-        "name": "Hannah the Model",
+        "name": "Chelsea the Bookworm",
         "interests": [
-            "fashion",
-            "paris",
-            "france",
-            "tea",
-            "traveling"
+            "reading",
+            "writing",
+            "classics",
+            "coffee",
+            "walking"
         ],
         "values": [
-            "love",
-            "art"
+            "family",
+            "love"
         ],
-        "age": "24",
+        "age": "26",
         "coordinates": {
             "lat": 47.62446091996251,
             "long": -122.32016064226627
-        }
+    }
+    },
+    {
+        "name": "Ana the Artist",
+        "interests": [
+            "drawing",
+            "art",
+            "music",
+            "classical music",
+            "tea",
+            "running"
+        ],
+        "values": [
+            "post-modernism",
+            "beauty"
+        ],
+        "age": "32",
+        "coordinates": {
+            "lat": 47.62446091996251,
+            "long": -122.32016064226627
+    }
+    },
     }
 ]
 }
