@@ -25,42 +25,6 @@
         }
     },
     {
-        "name": "Tom the Family Guy",
-        "interests": [
-            "reading",
-            "writing",
-            "coffee",
-            "binge watching",
-            "netflix"
-        ],
-        "values": [
-            "family"
-        ],
-        "age": "32",
-        "coordinates": {
-            "lat": 47.599088077746394,
-            "long": -122.3339125374332
-        }
-    },
-    {
-        "name": "Mike the Gamer",
-        "interests": [
-            "xbox",
-            "gaming",
-            "beer",
-            "cs:go",
-            "playstation"
-        ],
-        "values": [
-            "lag kills"
-        ],
-        "age": "17",
-        "coordinates": {
-            "lat": 47.599088077746394,
-            "long": -122.3339125374332
-        }
-    },
-    {
         "name": "Bob the Average Guy",
         "interests": [
             "reading",
@@ -287,44 +251,6 @@
             "long": -122.32016064226627
     }
     },
-    {
-        "name": "Natalie the Lawyer",
-        "interests": [
-            "law",
-            "bird law",
-            "coffee",
-            "running"
-        ],
-        "values": [
-            "love",
-            "individuality"
-        ],
-        "age": "33",
-        "coordinates": {
-            "lat": 47.62446091996251,
-            "long": -122.32016064226627
-    }
-    },
-    {
-        "name": "Maria the Engineer",
-        "interests": [
-            "science",
-            "tech",
-            "engineering",
-            "hackathons",
-            "coffee",
-            "running"
-        ],
-        "values": [
-            "individuality",
-            "free speech",
-            "activism"
-        ],
-        "age": "22",
-        "coordinates": {
-            "lat": 47.62446091996251,
-            "long": -122.32016064226627
-    }
     },
     {
         "name": "Hannah the Model",
