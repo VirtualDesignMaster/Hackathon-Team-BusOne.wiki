@@ -26,6 +26,8 @@ Tools that we will use
 * Data formatted in a way to process algorithmically
 
 
+Data
+* Location for all people will be Moscone Center 37.7843° N, 122.4007° W
 
 # Day Two - After the Hackathon
 
