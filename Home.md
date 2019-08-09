@@ -7,3 +7,13 @@ Match people together algorithmically so that people with like hobbies and perso
 ## Why do this?
 
 Mentoring is most successful when the mentor/mentee have a personal connection and share things in common other than the technology or career goal.  The goal is to increase the likelihood of a successful mentoring engagement by better matching people at the outset.
+
+# How we build it
+
+Tools that we will use
+* GitHub for collaboration and code sharing
+* Algorithmia for matching algorithm 
+* Slack for chat and possibly web hook integration
+* Ecamm Live to broadcast the craziness
+* Skype for video chatting 
+
