@@ -8,7 +8,7 @@
     },
     "group1": [
     {
-        "name": "James the Sports Guy",
+        "name": "Mentor 1",
         "interests": [
             "cricket",
             "sitting",
@@ -25,7 +25,7 @@
         }
     },
     {
-        "name": "Alan the Writer",
+        "name": "Mentor 2",
         "interests": [
             "books",
             "reading",
@@ -44,7 +44,7 @@
         }
     }
     ,{
-        "name": "Steve the Programmer",
+        "name": "Mentor 3",
         "interests": [
             "programming",
             "artificial intelligence",
@@ -64,7 +64,7 @@
         }
     },
     {
-        "name": "Kyle the Foodie",
+        "name": "Mentor 4",
         "interests": [
             "italian food",
             "thai food",
@@ -83,7 +83,7 @@
         }
     },
     {
-        "name": "Vincent the Romantic",
+        "name": "Mentor 5",
         "interests": [
             "surfing",
             "poetry",
@@ -105,7 +105,7 @@
 ],
     "group2": [
     {
-        "name": "Julia the Jukebox",
+        "name": "Mentee 1",
         "interests": [
             "music",
             "rock",
@@ -122,7 +122,7 @@
         }
     },
     {
-        "name": "Chelsea the Bookworm",
+        "name": "Mentee 2",
         "interests": [
             "reading",
             "writing",
@@ -141,7 +141,7 @@
     }
     },
     {
-        "name": "Laea the Space Pirate",
+        "name": "Mentee 3",
         "interests": [
             "coffee",
             "pirating",
@@ -159,7 +159,7 @@
     }
     },
     {
-        "name": "Hannah the Model",
+        "name": "Mentee 4",
         "interests": [
             "fashion",
             "paris",
