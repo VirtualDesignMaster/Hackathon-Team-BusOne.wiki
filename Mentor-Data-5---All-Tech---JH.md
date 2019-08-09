@@ -11,10 +11,10 @@
         "name": "Mentor 1",
         "interests": [
             "networking",
-			"cloud",
-			"storage",
-			"VMware",
-			"IoT"
+            "cloud",
+            "storage",
+            "VMware",
+            "IoT"
         ],
         "values": [
             "individuality"
@@ -28,11 +28,11 @@
     {
         "name": "Mentor 2",
         "interests": [
-			"networking",
-			"PowerShell",
-			"Python",
-			"Microsoft Azure",
-			"storage"
+            "networking",
+            "PowerShell",
+            "Python",
+            "Microsoft Azure",
+            "storage"
         ],
         "values": [
             "spirituality"
@@ -46,11 +46,11 @@
     ,{
         "name": "Mentor 3",
         "interests": [
-			"HyperV",
-			"DevOps",
-			"networking",
-			"Javascript",
-			"VMware"
+            "HyperV",
+            "DevOps",
+            "networking",
+            "Javascript",
+            "VMware"
         ],
         "values": [
             "individuality",
@@ -65,11 +65,11 @@
     {
         "name": "Mentor 4",
         "interests": [
-			"programming",
-			"Microsoft Azure",
-			"PowerShell",
-			"Terraform",
-			"cloud"
+            "programming",
+            "Microsoft Azure",
+            "PowerShell",
+            "Terraform",
+            "cloud"
         ],
         "values": [
             "good food"
@@ -83,11 +83,11 @@
     {
         "name": "Mentor 5",
         "interests": [
-			"VMware",
-			"Terraform",
-			"Javascript",
-			"networking",
-			"KVM"
+            "VMware",
+            "Terraform",
+            "Javascript",
+            "networking",
+            "KVM"
         ],
         "values": [
             "love",
@@ -104,11 +104,11 @@
     {
         "name": "Mentee 1",
         "interests": [
-			"DevOps",
-			"programming",
-			"PowerShell",
-			"networking",
-			"HyperV"
+            "DevOps",
+            "programming",
+            "PowerShell",
+            "networking",
+            "HyperV"
         ],
         "values": [
             "individuality"
@@ -122,11 +122,11 @@
     {
         "name": "Mentee 2",
         "interests": [
-			"cloud",
-			"KVM",
-			"programming",
-			"networking",
-			"VMware"
+            "cloud",
+            "KVM",
+            "programming",
+            "networking",
+            "VMware"
         ],
         "values": [
             "family",
@@ -141,11 +141,11 @@
     {
         "name": "Mentee 3",
         "interests": [
-			"artificial intelligence",
-			"networking",
-			"Javascript",
-			"Python",
-			"VMware"
+            "artificial intelligence",
+            "networking",
+            "Javascript",
+            "Python",
+            "VMware"
         ],
         "values": [
             "vegetarianism",
@@ -160,11 +160,11 @@
     {
         "name": "Mentee 4",
         "interests": [
-			"artificial intelligence",
-			"HyperV",
-			"Microsoft Azure",
-			"networking",
-			"PowerShell"
+            "artificial intelligence",
+            "HyperV",
+            "Microsoft Azure",
+            "networking",
+            "PowerShell"
         ],
         "values": [
             "love",
