@@ -27,7 +27,7 @@ _Case 1:_
 Mentor 1 to Mentee 1 had 4 interests in common  
 Mentor 1 to Mentee 2 had 4 interests in common  
 
-Mentor 2 to Mentee 2 had 3 interests in common 
+Mentor 2 to Mentee 2 had 3 interests in common  
 Mentor 2 to Mentee 3 had 2 interests in common  
 
 _Result:  Matched Mentor 1 to Mentee 2, matched mentor 2 to mentee 2_
