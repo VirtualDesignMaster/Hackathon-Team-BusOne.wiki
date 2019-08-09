@@ -34,7 +34,7 @@
 * ruby client working but not connected to rails framework yet
 * user data not being outputted via JSON yet
 
-# Sprint Three
+# Sprint Three 5:00 PM-12:00 PM
 * programmatically push a sample JSON file to the Algorithmia API in the rails application
 * create user-based (mentee) output to feed JSON for Algorithmia request (use sample mentor data)
 * finish up marketing pitch deck
