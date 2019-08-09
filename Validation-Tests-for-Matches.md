@@ -17,6 +17,6 @@ Mentor 1 to Mentee 2 had 3 interests in common
 
 _Result:  Matched Mentor 1 to Mentee 2_
 
-**Summary: Observed that mentor to mentee match will occur based on number of interests matched**
+**Summary: Observed that mentor to mentee match will occur based on number of interests in common**
 
 
