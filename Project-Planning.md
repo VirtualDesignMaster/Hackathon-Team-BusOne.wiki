@@ -25,11 +25,19 @@
 # Retrospective Two
 
 ### Successes
+* algorithm acts as expected with various data samples
+* sample web app built locally
+* marketing presentation created for the pitch deck
 
 ### Challenges
+* rails app only running on one laptop and requires work to run as a shareable distributed app
+* ruby client working but not connected to rails framework yet
+* user data not being outputted via JSON yet
 
-
-# Spring Three
+# Sprint Three
+* programmatically push a sample JSON file to the Algorithmia API in the rails application
+* create user-based (mentee) output to feed JSON for Algorithmia request (use sample mentor data)
+* finish up marketing pitch deck
 
 ### Successes
 
