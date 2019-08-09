@@ -11,7 +11,7 @@
         "name": "Mentor 1",
         "interests": [
             "VMware",
-            "virtualization",
+            "hyperv",
             "cloud",
             "networking"
         ],
@@ -49,9 +49,8 @@
             "programming",
             "artificial intelligence",
             "computers",
-            "coffee",
-            "cycling",
-            "poetry"
+            "cloud",
+            "devops"
         ],
         "values": [
             "individuality",
@@ -66,12 +65,11 @@
     {
         "name": "Mentor 4",
         "interests": [
-            "italian food",
-            "thai food",
-            "chinese food",
-            "waffles",
-            "coffee",
-            "tea"
+            "devops",
+            "artificial intelligence",
+            "hyperv",
+            "storage",
+            "devops"
         ],
         "values": [
             "good food"
@@ -85,12 +83,11 @@
     {
         "name": "Mentor 5",
         "interests": [
-            "surfing",
-            "poetry",
-            "romantic comedies",
-            "coffee",
-            "long walks",
-            "candles"
+            "vmware",
+            "devops",
+            "cloud",
+            "GCP",
+            "python"
         ],
         "values": [
             "love",
@@ -107,10 +104,10 @@
     {
         "name": "Mentee 1",
         "interests": [
-            "music",
-            "rock",
-            "coffee",
-            "guitar hero"
+            "hyperv",
+            "cloud",
+            "terraform",
+            "networking"
         ],
         "values": [
             "individuality"
@@ -124,11 +121,11 @@
     {
         "name": "Mentee 2",
         "interests": [
-            "reading",
-            "writing",
-            "classics",
-            "coffee",
-            "walking"
+            "devops",
+            "cloud",
+            "powershell",
+            "azure",
+            "powecli"
         ],
         "values": [
             "family",
@@ -162,11 +159,11 @@
     {
         "name": "Mentee 4",
         "interests": [
-            "fashion",
-            "paris",
-            "france",
-            "tea",
-            "traveling"
+            "vmware",
+            "devops",
+            "terraform",
+            "cloud",
+            "hyperv"
         ],
         "values": [
             "love",
