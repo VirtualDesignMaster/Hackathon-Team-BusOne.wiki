@@ -8,24 +8,6 @@
     },
     "group1": [
     {
-        "name": "Tom the Family Guy",
-        "interests": [
-            "reading",
-            "writing",
-            "coffee",
-            "binge watching",
-            "netflix"
-        ],
-        "values": [
-            "family"
-        ],
-        "age": "32",
-        "coordinates": {
-            "lat": 47.599088077746394,
-            "long": -122.3339125374332
-        }
-    },
-    {
         "name": "Mike the Gamer",
         "interests": [
             "xbox",
@@ -234,24 +216,6 @@
     }
     },
     {
-        "name": "Jules the Hipster",
-        "interests": [
-            "Scruffy Beards",
-            "coffee",
-            "tumblr",
-            "postmodern art"
-        ],
-        "values": [
-            "individuality",
-            "relationships"
-        ],
-        "age": "21",
-        "coordinates": {
-            "lat": 47.62446091996251,
-            "long": -122.32016064226627
-    }
-    },
-    {
         "name": "Hale the Chef",
         "interests": [
             "food",
@@ -265,45 +229,6 @@
             "love"
         ],
         "age": "29",
-        "coordinates": {
-            "lat": 47.62446091996251,
-            "long": -122.32016064226627
-    }
-    },
-    {
-        "name": "Natalie the Lawyer",
-        "interests": [
-            "law",
-            "bird law",
-            "coffee",
-            "running"
-        ],
-        "values": [
-            "love",
-            "individuality"
-        ],
-        "age": "33",
-        "coordinates": {
-            "lat": 47.62446091996251,
-            "long": -122.32016064226627
-    }
-    },
-    {
-        "name": "Maria the Engineer",
-        "interests": [
-            "science",
-            "tech",
-            "engineering",
-            "hackathons",
-            "coffee",
-            "running"
-        ],
-        "values": [
-            "individuality",
-            "free speech",
-            "activism"
-        ],
-        "age": "22",
         "coordinates": {
             "lat": 47.62446091996251,
             "long": -122.32016064226627
