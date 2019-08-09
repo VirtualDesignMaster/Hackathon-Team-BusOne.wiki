@@ -10,16 +10,15 @@
     {
         "name": "James the Sports Guy",
         "interests": [
-            "cycling",
-            "running",
-            "walking",
+            "cricket",
+            "sitting",
             "basketball",
-            "traveling"
+            "computers"
         ],
         "values": [
             "individuality"
         ],
-        "age": "29",
+        "age": "56",
         "coordinates": {
             "lat": 47.599088077746394,
             "long": -122.3339125374332
