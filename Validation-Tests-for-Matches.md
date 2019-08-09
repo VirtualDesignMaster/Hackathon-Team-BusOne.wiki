@@ -1,7 +1,6 @@
-**Settings:
-Weighting of all values other than interests set to zero**
+**Settings: Weighting of all values other than interests set to zero**
 
-##Test 1:
+## Test 1: 
 Determine that matches occur based on number of interests in common
 
 _Case 1:_  
