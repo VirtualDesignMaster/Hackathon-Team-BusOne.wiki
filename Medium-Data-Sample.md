@@ -8,24 +8,6 @@
     },
     "group1": [
     {
-        "name": "Bob the Average Guy",
-        "interests": [
-            "reading",
-            "beer",
-            "gaming",
-            "tea"
-        ],
-        "values": [
-            "family",
-            "religion"
-        ],
-        "age": "35",
-        "coordinates": {
-            "lat": 47.599088077746394,
-            "long": -122.3339125374332
-        }
-    },
-    {
         "name": "James the Sports Guy",
         "interests": [
             "cycling",
@@ -172,25 +154,6 @@
             "individuality"
         ],
         "age": "39",
-        "coordinates": {
-            "lat": 47.62446091996251,
-            "long": -122.32016064226627
-    }
-    },
-    {
-        "name": "Hale the Chef",
-        "interests": [
-            "food",
-            "cooking",
-            "tea",
-            "microbrewery",
-            "turkish cuisine"
-        ],
-        "values": [
-            "family",
-            "love"
-        ],
-        "age": "29",
         "coordinates": {
             "lat": 47.62446091996251,
             "long": -122.32016064226627
