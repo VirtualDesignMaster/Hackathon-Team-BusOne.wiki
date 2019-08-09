@@ -11,9 +11,23 @@ Mentoring is most successful when the mentor/mentee have a personal connection a
 # How we build it
 
 Tools that we will use
-* GitHub for collaboration and code sharing
+* GitHub for collaboration, task/feature management, and code sharing
 * Algorithmia for matching algorithm 
 * Slack for chat and possibly web hook integration
 * Ecamm Live to broadcast the craziness
 * Skype for video chatting 
+* A survey tool of some kind
 
+# Requirements
+
+* Information which will be used to match people (mentoring goal, hobbies, work experience, music, movies)
+* Way to collect and store information
+* Algorithm to do matching based on personality criteria
+* Data formatted in a way to process algorithmically
+
+
+
+# Day Two - After the Hackathon
+
+* Create a profile
+* Update my information
