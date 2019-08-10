@@ -8,13 +8,13 @@
     },
     "group1": [
     {
-        "name": "Mentor 1",
+        "name": "Rene van den Bedem",
         "interests": [
-            "networking",
-            "cloud",
-            "storage",
-            "VMware",
-            "IoT"
+            "VCDX",
+            "NPX",
+            "Togaf",
+            "Enterprise Architect",
+            "Master Enterprise Architect"
         ],
         "values": [
             "individuality"
@@ -26,12 +26,12 @@
         }
     },
     {
-        "name": "Mentor 2",
+        "name": "Timothy Patterson",
         "interests": [
-            "networking",
+            "AWS",
             "PowerShell",
             "Python",
-            "Microsoft Azure",
+            "Devops",
             "storage"
         ],
         "values": [
@@ -44,10 +44,10 @@
         }
     }
     ,{
-        "name": "Mentor 3",
+        "name": "Lior Kamrat",
         "interests": [
             "HyperV",
-            "DevOps",
+            "Azure",
             "networking",
             "Javascript",
             "VMware"
@@ -63,10 +63,10 @@
         }
     },
     {
-        "name": "Mentor 4",
+        "name": "Katarina Wagnerova",
         "interests": [
-            "programming",
-            "Microsoft Azure",
+            "vmware",
+            "vrealize",
             "PowerShell",
             "Terraform",
             "cloud"
@@ -81,13 +81,13 @@
         }
     },
     {
-        "name": "Mentor 5",
+        "name": "Byron Schaller",
         "interests": [
-            "VMware",
+            "Ansible",
             "Terraform",
-            "Javascript",
-            "networking",
-            "KVM"
+            "Jenkins",
+            "Puppet",
+            "Chef"
         ],
         "values": [
             "love",
