@@ -1,4 +1,4 @@
-'''json
+```json
 {
     "scoring_weights": {
       "interests": 1.5,
@@ -178,4 +178,4 @@
     }
 ]
 }
-'''
+```
